@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+target/
+*.log
+dist/
+.env
+.DS_Store
+build/
+out/
